@@ -46,4 +46,15 @@ An interactive dashboard created using Plotly to visualize:
 - Weather_Dashboard.html: Interactive dashboard.
 
 ## Team
-Weather Prediction Project
+(leader)khaled elshahawy
+ 692500309
+ahmed hany 
+692500258
+ali mahmoud 
+692500366
+ahmed ayman
+692500280
+Zainab Bahaa Eldeen 
+692600338
+nada atef 
+692600309
